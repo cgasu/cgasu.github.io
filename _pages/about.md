@@ -13,7 +13,7 @@ Previously, I was a Software Engineer at Microsoft (2021--2022). I received my M
 
 ## Education
 
-- **Ph.D. in Computer Science**, Arizona State University, 2024--2029 (Expected)
+- **Ph.D. in Computer Science**, Arizona State University, 2024--2028 (Expected)
 - **M.S.E. in Computer Science and Technology**, University of Chinese Academy of Sciences, 2018--2021
 - **B.Eng. in Computer Science and Technology**, Shandong University, 2014--2018
 
