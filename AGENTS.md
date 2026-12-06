@@ -56,7 +56,6 @@ files/               # Downloadable files (CV.pdf)
 images/              # Site images (profile, favicons)
 scripts/             # Utility scripts (CV markdown-to-JSON conversion)
 markdown_generator/  # Jupyter notebooks/Python to generate content from TSV
-talkmap/             # Talk map visualization (Leaflet)
 ```
 
 Layout inheritance: `compress.html` -> `default.html` -> `single.html` / `archive.html` / `talk.html`

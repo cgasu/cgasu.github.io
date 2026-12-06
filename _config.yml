@@ -21,7 +21,7 @@ repository               : "cgasu/cgasu.github.io"
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
-  avatar           : "profile.png"
+  avatar           : "profile-400.jpg" # full-resolution original: profile.png
   name             : "Cheng Guo"
   pronouns         :
   bio              : "Ph.D. Student in Computer Science"
@@ -32,6 +32,7 @@ author:
 
   # Academic websites
   googlescholar    : "https://scholar.google.com/citations?user=YDhsoP0AAAAJ&hl=en"
+  dblp             : "https://dblp.org/pid/76/5349-14.html"
   orcid            : "https://orcid.org/0009-0006-4843-7262"
 
   # Repositories and software development
@@ -140,10 +141,13 @@ exclude:
   - LICENSE
   - local
   - log
+  - markdown_generator
   - node_modules
   - package.json*
   - Rakefile
   - README
+  - README.md
+  - scripts
   - AGENTS.md
   - CONTRIBUTING.md
   - tmp
@@ -181,7 +185,7 @@ collections:
     output: true
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
     output: true
